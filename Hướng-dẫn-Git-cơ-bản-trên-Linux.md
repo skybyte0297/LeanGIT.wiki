@@ -1,4 +1,4 @@
-# Học Git cơ bản trên Linux
+# Hướng dẫn Git cơ bản trên Linux
 
 Việc trao đổi, xây dựng code Project trong một team là hết sức quan trọng. Cách đóng gói rồi gửi code qua một kênh trung gian rồi các thành viên khác phải tải về chỉnh sửa theo cách truyền thống đem lại nhiều bất tiện về mặt thời gian cũng như rối rắm trong quá trình quản lý. Git ra đời để giải quyết bài toán này.
 
@@ -10,7 +10,6 @@ Việc trao đổi, xây dựng code Project trong một team là hết sức qu
 **Git** là một hệ thống kiểm soát các phiên bản để theo dõi các thay đổi trong các tệp máy tính và phối hợp công việc trên các tệp đó giữa nhiều người. Nó chủ yếu được sử dụng để quản lý mã nguồn trong phát triển phần mềm và theo dõi các thay đổi của các tập tin.
 
 **GitHub** là một dịch vụ cung cấp kho lưu trữ mã nguồn Git dựa trên nền web cho các dự án phát triển phần mềm. GitHub cung cấp cả phiên bản trả tiền lẫn miễn phí cho các tài khoản. Các dự án mã nguồn mở sẽ được cung cấp kho lưu trữ miễn phí.
-
 
 Ngoài ra, Github còn được goi là mạng xã hội của giới IT khi mà bạn có thể lên đây và học hỏi nhiều kĩ năng từ những bài viết từ nhiều thành viên của cộng đồng. Cũng như hỏi đáp những thắc mắc, vấn đề trong việc fix code.
 
