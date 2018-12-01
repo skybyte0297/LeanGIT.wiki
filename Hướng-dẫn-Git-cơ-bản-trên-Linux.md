@@ -67,5 +67,46 @@ Thư mục .git chứa những thông tin của khó chứa. Chúng ta không c�
 #### Remote Repository
 Đăng nhập vào trang [Github](https://github.com/) và click vào dấu **+** chọn **New Repository**:
 
+Các tùy chọn còn lại bạn có thể chọn hoặc không. Click vào **Create repository** nếu như thiết lập xong.
 
 
+### 3. Vòng đời trạng thái của tập tin
+
+[Image]
+
+**Untracked**: Là trạng thái mà các tập tin chưa được đăng kí làm việc với Git. 
+
+**Tracked**: Là trạng thái mà các tập tin đã đăng kí với  Git. Git sẽ tự động phát hiện thay đổi khi có bất kì tác động nào vào file đó. 
+
+Các trạng thái **Unmodified**(chưa chỉnh sửa), **Modified**(đã chỉnh sửa) và **Staged**(Đã sẵn sàng để Commit) là trạng thái phụ của **Tracked**.
+
+**_Làm sao để đăng kí một tập tin với Git?_**
+Khi có bất kì một tập tin được thêm mới vào trong thư mục làm việc của bạn thì nó sẽ ở trạng thái Untracked. Bây giờ ta thử tạo một tập tin mới tên là index.html. Sau đó sử dụng lệnh sau để xem trạng thái của Git trong thư mục làm việc.
+
+```sh
+$ touch index.html
+$ git status 
+On branch master
+No commits yet
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	index.html
+nothing added to commit but untracked files present (use "git add" to track)
+```
+Từ kết quả cho thấy file index.html đang ở trạng thái Untracked. Để đưa nó về Tracked bạn phải sử dụng lệnh git add ten_file. Sau đó dùng kiểm tra trạng thái của file:
+```sh
+$ git add index.html
+$ git status
+On branch master
+No commits yet
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+	new file:   index.html
+```
+Kết quả hiển thị như trên chính tỏ file đã chuyển sang trạng thái Tracked thành công. 
+
+**Lưu ý**: với file lần đầu tiên đăng kí với Git thì đồng nghĩa với việc nó được chuyển thẳng về trạng thái **Staged**.
+
+### 4. Một số hoạt động trên Git thường sử dụng.
+
+To be continue ...!
